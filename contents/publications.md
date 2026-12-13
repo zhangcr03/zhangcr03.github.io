@@ -10,8 +10,6 @@
 
 - **Blockchain E-Invoicing, Digital Tax Administration, and Stock Price Crash Risk**. Revise and resubmit at *Journal of Financial Stability*.
 
-- **Scales and Spreadsheets: Judicial Improvements and Corporate Cost Management Decisions**. Under review at *The British Accounting Review*.
+- **Scales and Spreadsheets: Judicial Improvements and Corporate Cost Management Decisions**. Revise and resubmit at *The British Accounting Review*.
 
 - **Technology-Enabled Regulation and Capital Market Price Discovery**. Under review at *Journal of International Financial Markets, Institutions and Money*.
-
-- **How Dividend Tax Policy Reshapes Corporate Liquidity Management: Evidence from China**. Under review at *Pacific-Basin Finance Journal*.
